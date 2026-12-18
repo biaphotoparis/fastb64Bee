@@ -4,7 +4,7 @@
  "repo": "biaphotoparis/fastb64Bee",
  "branch": "hive",
  "published": "main",
- "paused": true,
+ "paused": false,
  "tasks": "hive/tasks.jsonl",
  "check": "sh bee/check.sh",
  "protected": [
