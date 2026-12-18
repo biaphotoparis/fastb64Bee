@@ -12,14 +12,12 @@
   "tests/**",
   "LICENSE"
  ],
- "backoff_hours": 0,
+ "backoff_hours": 2,
  "members": {
-  "only": [
-   344129072
-  ],
-  "min_account_age_days": 0,
-  "all_trusted": true,
-  "deals_per_day": 50
+  "min_account_age_days": 90,
+  "all_trusted": false,
+  "deals_per_day": 5,
+  "most_active": 20
  },
  "judge": {
   "kind": "common",
