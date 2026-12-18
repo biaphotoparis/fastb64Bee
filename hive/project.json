@@ -24,7 +24,7 @@
  "judge": {
   "kind": "common",
   "repetitions": 10,
-  "timeout_seconds": 3600,
+  "timeout_seconds": 600,
   "metrics": [
    "suspects",
    "suspects_incomplete_analysis",
@@ -102,6 +102,16 @@
   ]
  },
  "cutter": {
-  "open": 6
+  "open": 6,
+  "floors": {
+   "gain_throughput_encode_small": 0.025,
+   "gain_throughput_encode_large": 0.26,
+   "gain_throughput_decode_small": 0.042,
+   "gain_throughput_decode_large": 0.071,
+   "gain_instructions_encode_small": 0.05,
+   "gain_instructions_encode_large": 0.05,
+   "gain_instructions_decode_small": 0.05,
+   "gain_instructions_decode_large": 0.05
+  }
  }
 }
