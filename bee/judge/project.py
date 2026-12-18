@@ -137,7 +137,7 @@ class Project:
     NAME = "fastb64Bee"
     PACKAGES = []                       # the common image is enough
     SOURCES = ["src/*.c", "include/*.h"]
-    REQUIRED_SOURCES = ["src/fastb64.c", "include/fastb64.h"]
+    REQUIRED_SOURCES = ["src/encode.c", "src/decode.c", "include/fastb64.h"]
     TOOLING = ["bee/judge"]
     BASE_HEADERS = ["include/fastb64.h"]
     BUILD = "bee/judge/build.sh"

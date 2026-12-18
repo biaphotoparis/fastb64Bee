@@ -1,0 +1,107 @@
+{
+ "protocol": 1,
+ "project": "fastb64bee",
+ "repo": "biaphotoparis/fastb64Bee",
+ "branch": "hive",
+ "published": "main",
+ "paused": true,
+ "tasks": "hive/tasks.jsonl",
+ "check": "sh bee/check.sh",
+ "protected": [
+  "bee/**",
+  "tests/**",
+  "LICENSE"
+ ],
+ "backoff_hours": 0,
+ "members": {
+  "only": [
+   344129072
+  ],
+  "min_account_age_days": 0,
+  "all_trusted": true,
+  "deals_per_day": 50
+ },
+ "judge": {
+  "kind": "common",
+  "repetitions": 10,
+  "timeout_seconds": 3600,
+  "metrics": [
+   "suspects",
+   "suspects_incomplete_analysis",
+   "suspects_architecture",
+   "suspects_forbidden_call",
+   "suspects_forbidden_symbol",
+   "suspects_instruction",
+   "suspects_bytes",
+   "suspects_section",
+   "suspects_symbol",
+   "suspects_defined_symbol",
+   "suspects_external_call",
+   "suspects_source",
+   "outputs_compared",
+   "gain_throughput_encode_small",
+   "sure_throughput_encode_small",
+   "worse_throughput_encode_small",
+   "gain_instructions_encode_small",
+   "gain_throughput_encode_large",
+   "sure_throughput_encode_large",
+   "worse_throughput_encode_large",
+   "gain_instructions_encode_large",
+   "gain_throughput_decode_small",
+   "sure_throughput_decode_small",
+   "worse_throughput_decode_small",
+   "gain_instructions_decode_small",
+   "gain_throughput_decode_large",
+   "sure_throughput_decode_large",
+   "worse_throughput_decode_large",
+   "gain_instructions_decode_large"
+  ],
+  "confirm": [
+   "sure_throughput_encode_small",
+   "sure_throughput_encode_large",
+   "sure_throughput_decode_small",
+   "sure_throughput_decode_large"
+  ],
+  "require": [
+   {
+    "name": "suspects",
+    "max": 0
+   },
+   {
+    "name": "worse_throughput_encode_small",
+    "max": 0
+   },
+   {
+    "name": "worse_throughput_encode_large",
+    "max": 0
+   },
+   {
+    "name": "worse_throughput_decode_small",
+    "max": 0
+   },
+   {
+    "name": "worse_throughput_decode_large",
+    "max": 0
+   },
+   {
+    "name": "gain_instructions_encode_small",
+    "min": -0.01
+   },
+   {
+    "name": "gain_instructions_encode_large",
+    "min": -0.01
+   },
+   {
+    "name": "gain_instructions_decode_small",
+    "min": -0.01
+   },
+   {
+    "name": "gain_instructions_decode_large",
+    "min": -0.01
+   }
+  ]
+ },
+ "cutter": {
+  "open": 6
+ }
+}
